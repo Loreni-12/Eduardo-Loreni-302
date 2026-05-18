@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Perfeito — vou ajustar o README pra refletir **o que você realmente tinha no seu projeto original (do .zip)** + as melhorias que você aplicou, sem inventar coisa fora da sua base.
 
-## Getting Started
+---
 
-First, run the development server:
+# 📄 Sistema de Gestão de Currículos
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📌 Sobre o projeto
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Este projeto é uma aplicação web desenvolvida com Next.js para gerenciamento de currículos. A partir de uma versão inicial com estrutura básica, o sistema foi reorganizado e melhorado para atender boas práticas de desenvolvimento e os requisitos do trabalho proposto.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 O que foi feito no projeto
 
-## Learn More
+Com base no projeto original enviado:
 
-To learn more about Next.js, take a look at the following resources:
+* Reorganização da estrutura de pastas (remoção de duplicações e melhor separação)
+* Padronização do uso da pasta `src`
+* Separação entre interface, lógica e dados
+* Limpeza de arquivos desnecessários (como `.next`)
+* Criação de componentes reutilizáveis
+* Melhoria na organização das rotas utilizando o App Router
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧩 Funcionalidades implementadas
 
-## Deploy on Vercel
+* 📋 Listagem de currículos
+* ➕ Cadastro de novos currículos
+* 🔍 Filtro por nome e cargo
+* 🧾 Visualização de detalhes por ID (rota dinâmica)
+* 💾 Armazenamento de dados no localStorage
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🧠 Melhorias aplicadas
+
+* Organização do código em:
+
+  * componentes
+  * hooks
+  * services
+  * types
+* Separação entre lógica e interface
+* Estrutura preparada para crescimento do projeto
+* Criação de base para formulários com validação
+* Preparação para uso de bibliotecas como:
+
+  * React Hook Form
+  * Yup
+  * máscaras de input
+  * notificações (toast)
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+* Next.js
+* Tailwind CSS
+* JavaScript / TypeScript
+
+---
+
+## 🎯 Objetivo
+
+Melhorar um projeto existente, aplicando:
+
+* Boas práticas de organização
+* Componentização
+* Estrutura escalável
+* Base para funcionalidades mais avançadas
+
+---
+
+## 📌 Observações
+
+* O projeto original foi utilizado como base
+* As melhorias focaram principalmente na organização e estrutura
+* Algumas funcionalidades foram preparadas para evolução futura
+
+---
+
+Se quiser, posso agora:
+👉 deixar esse README com cara de **projeto top de GitHub (com badges, preview, etc.)**
+👉 ou adaptar exatamente no formato que seu professor costuma cobrar
+
+Só me fala 👍
